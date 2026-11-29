@@ -1,8 +1,8 @@
 module.exports = {
   port: process.env.PORT || 3000,
 
-  // used by /api/admin/export and /api/admin/reset
-  adminKey: 'shopledger-admin-2021',
+  // Set SHOPLEDGER_ADMIN_KEY in the environment to enable admin export.
+  adminKey: process.env.SHOPLEDGER_ADMIN_KEY || '',
 
   shop: {
     name: 'Corner Shop Kirana & Wholesale',

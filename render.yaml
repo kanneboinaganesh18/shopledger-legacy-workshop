@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: shopledger-demo
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SHOPLEDGER_ADMIN_KEY
+        generateValue: true
